@@ -2,6 +2,7 @@
 #include <QJsonArray>
 #include <QMouseEvent>
 #include <QVBoxLayout>
+#include <QJsonDocument>
 #include "globalfx.h"
 
 /// @brief Constructs a new FXManagerWidget instance.
