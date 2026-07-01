@@ -27,6 +27,18 @@
 
 #define SAVE_PATH "Saves/save.json"
 
+/// @class AudioWidget
+/// @brief A widget for managing audio playback and spatial sound effects.
+/// 
+/// The AudioWidget class provides a user interface for controlling various
+/// audio-related features such as spatial sound, room acoustics, and audio
+/// engine settings. It allows users to load audio files, adjust volume,
+/// enable/disable spatial sound, and configure audio listener properties.
+///
+/// This class integrates with Qt's audio engine to provide immersive audio
+/// experiences with 3D positional audio support.
+///
+/// @sa QAudioEngine, QSpatialSound, QAudioListener, QAudioRoom
 class FXManagerWidget : public QWidget {
 public:
   FXManagerWidget(QWidget *parent);

@@ -4,6 +4,12 @@
 #include <QVBoxLayout>
 #include "globalfx.h"
 
+/// @brief Constructs a new FXManagerWidget instance.
+///
+/// This constructor initializes the FX manager widget with the specified parent widget.
+/// It sets up the basic UI structure and connects necessary signals and slots.
+///
+/// @param parent The parent widget of this widget, or nullptr if no parent.
 FXManagerWidget::FXManagerWidget(QWidget *parent)
     : QWidget(parent)
 {
