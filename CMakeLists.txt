@@ -25,9 +25,9 @@ find_package(Qt6 REQUIRED COMPONENTS Widgets SpatialAudio)
 
 set(PROJECT_SOURCES
         main.cpp
-        mainwindow.cpp
-        mainwindow.h
-        mainwindow.ui
+#        mainwindow.cpp
+#        mainwindow.h
+#        mainwindow.ui
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
@@ -40,7 +40,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         fx.ui
         map.h map.cpp
         globalfx.h globalfx.cpp
-        
+
     )
 
 # Define target properties for Android with Qt 6 as:
